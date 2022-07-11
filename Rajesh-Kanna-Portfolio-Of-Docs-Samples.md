@@ -4,4 +4,4 @@ This is sample documentation for example.
 
 
 | column1 | Column 2 | Column 3|
-... |... |...
+--- |--- |---
