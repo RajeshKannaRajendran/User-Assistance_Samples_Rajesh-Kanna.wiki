@@ -33,7 +33,9 @@ Login in to Corestack PA account.
 
 [Corestack Login Page](![Login image](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/login%20page.jpg))
 
-Go to Actions>Edit Parmissions>Add Permission>Global Scope.
+
+
+Go to Actions>Edit Permissions>Add Permission>Global Scope.
 
 [Step by Step Permission Demo Dashboard](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/Permission%20Demo%20Dashboard.jpg)
 
