@@ -29,13 +29,18 @@ AM can create, assign  the dashboards to specific customer segments or all custo
 TA can create, assign  the dashboards to other user roles under the department.
 
 # How to assign permission under product admin
-1. Login in to Corestack PA account.
+1. Login in to Corestack PA account using PA credentials.
 
 ![Corestack login page](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/login%20page.jpg)
 
 2. Go to Actions>Edit Permissions>Add Permission>Global Scope.
 
 ![Step by Step Permission Demo Dashboard](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/Permission%20Demo%20Dashboard.jpg)
+
+3. Navigate to "FinOps Bundle" under "Select Role Types" and choose "FinOps admin".
+
+
+
 
 
 
