@@ -63,17 +63,9 @@ TA can create, assign  the dashboards to other user roles under the department.
 
 3. When the Permission Demo Dashboard is visible, then the view access for the dashboard is granted.
 
-
 # Glossary
 AM - Account Master
 PA - Product Admin
 TA - Tenant Admin.
 
-
-
-
-
-
-
-[rjsh.knna@gmail.com](referto:rjsh.knna@gmail.com)
 
