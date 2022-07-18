@@ -3,8 +3,6 @@
 2. [Title 2](#title-2)
 3. [Title 3](#Title-3)
 
-`Disclaimer:` The information contained in this document is based on the content provided for sample writing and on my own assumptions. "Not intended to use" on real life scenario.
-
 # Introduction
 The main object of this publication illustrates the usage of executive dashboard permission specifically from product admin persona.
 
