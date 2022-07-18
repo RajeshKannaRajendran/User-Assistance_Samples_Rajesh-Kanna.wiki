@@ -51,6 +51,10 @@ TA can create, assign  the dashboards to other user roles under the department.
 ![Finops admin grant acess](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/Finops%20admin%20grant%20acess.jpg)
 
 
+# How to verify access is granted
+1. Login in to Corestack finops admin account using AM credentials.
+
+
 
 
 |column1|Column 2|Column 3|Column 4
