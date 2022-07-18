@@ -3,8 +3,6 @@
 2. [Title 2](#title-2)
 3. [Title 3](#Title-3)
 
-
-
 # Title of my document
 ## Subtitle
 This is sample documentation for example.
