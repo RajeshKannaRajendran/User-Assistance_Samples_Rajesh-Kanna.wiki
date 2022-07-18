@@ -57,6 +57,12 @@ TA can create, assign  the dashboards to other user roles under the department.
 
 ![Finops Admin login page](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/finops%20admin%20login.jpg)
 
+2. Click "May 2022 Dashboard" and search "Permission Demo Dashboard" in filters. 
+
+
+3. When the Permission Demo Dashboard is visible, then the view access is granted.
+
+
 
 
 |column1|Column 2|Column 3|Column 4
