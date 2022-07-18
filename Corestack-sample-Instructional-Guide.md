@@ -3,9 +3,12 @@
 2. [Title 2](#title-2)
 3. [Title 3](#Title-3)
 
+### The information contained in this document is based on the content provided for sample and on my own assumptions. "Not intended to use" on real life scenario.
+
 # Title of my document
 ## Subtitle
-This is sample documentation for example.
+This is sample documentation for example..
+##Disclaimer
 
 # Title 2
 ## Prepare some chunks
