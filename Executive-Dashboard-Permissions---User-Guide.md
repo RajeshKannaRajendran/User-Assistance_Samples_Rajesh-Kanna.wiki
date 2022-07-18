@@ -34,8 +34,6 @@ TA can create, assign  the dashboards to other user roles under the department.
 # How to assign permission under product admin
 1. Login in to Corestack PA account using PA credentials.
 
-1.1. Enter the mail id and password, then click "Proceed".
-
 ![PA login Page](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/login%20page%201.jpg)
 
 2. Go to Actions>Edit Permissions>Add Permission>Global Scope.
@@ -75,3 +73,5 @@ PA - Product Admin
 TA - Tenant Admin.
 
 
+
+***
