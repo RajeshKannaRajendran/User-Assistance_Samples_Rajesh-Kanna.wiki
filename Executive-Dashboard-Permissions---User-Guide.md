@@ -44,6 +44,12 @@ TA can create, assign  the dashboards to other user roles under the department.
 
 ![Granted Access](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/Grant%20Access.jpg)
 
+5. A pop-up screen will be visible to confirm the access provided to FinOps admin.
+
+6. Verify the access provided to finOps admin and Click "Apply".
+
+
+
 
 
 
