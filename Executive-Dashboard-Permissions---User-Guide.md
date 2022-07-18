@@ -1,0 +1,47 @@
+# Table of Contents
+1. [Introduction](#Title-1)
+2. [Title 2](#title-2)
+3. [Title 3](#Title-3)
+
+###`Disclaimer:` The information contained in this document is based on the content provided for sample writing and on my own assumptions. "Not intended to use" on real life scenario.
+
+# Introduction
+## Overview
+The main object of this publication illustrates the usage of executive dashboard permission specifically from product admin persona.
+
+## Intended audience
+This publication is for  the below user personas:
+* Product admin,
+* An Account Master, and
+* Tenant admin.
+
+## Prerequisite
+These Persona's should have access to CoreStack dashboard.
+
+# Admin roles and responsibilities
+## Product Admin (PA):
+PA can create, assign and/or share the dashboards to specific customer segments or all customers segments in the system. PA can also create, assign, and/or share the dashboard to specific user roles under product bundles.
+
+## Account Master (AM)
+AM can create, assign  the dashboards to specific customer segments or all customers segments in the system. AM can also create, assign, and/or share the dashboard to specific user roles under the department.
+
+## Tenant Admin (TA)
+TA can create, assign  the dashboards to other user roles under the department.
+
+# How to assign permission under product admin
+Login in to Corestack PA account.
+
+
+
+
+|column1|Column 2|Column 3|Column 4
+---|---|---|---
+|Col text|Line Text|Preview Text|Sample Text
+|Sew|Few|Past|Present
+|King|Queen|Prince|Princess
+
+
+[rjsh.knna@gmail.com](mailto:rjsh.knna@gmail.com)
+
+
+![Example image](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/20191202_152759.jpg)
