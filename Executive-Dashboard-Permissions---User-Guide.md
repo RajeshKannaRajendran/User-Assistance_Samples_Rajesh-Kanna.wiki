@@ -1,7 +1,13 @@
 # Table of Contents
-1. [Title of my document](#Title-of-my-document)
-2. [Title 2](#title-2)
-3. [Title 3](#Title-3)
+1. [Introduction](#Title-1)
+2. [Intended audience](#title-2)
+3. [Prerequisite](#Title-3)
+4. [Admin roles and responsibilities](#Title-4)
+5. [How to assign permission under product admin](#Title-5)
+6. [How to verify access is granted](#Title-6)
+7. [Glossary](#Title-7)
+
+`Disclaimer:` The information contained in this document is based on the content provided for sample writing and on my own assumptions. "Not intended to use" on real life scenario.
 
 # Introduction
 The main object of this publication illustrates the usage of executive dashboard permission specifically from product admin persona.
