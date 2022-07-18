@@ -38,6 +38,7 @@ TA can create, assign  the dashboards to other user roles under the department.
 
 3. Navigate to "FinOps Bundle" under "Select Role Types" and choose "FinOps admin".
 
+![Finops Bundle](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/Finops%20Bundle%201.jpg)
 
 
 4. Go to "Select Permission" and choose "View" under "Granted" access and click "Apply".
