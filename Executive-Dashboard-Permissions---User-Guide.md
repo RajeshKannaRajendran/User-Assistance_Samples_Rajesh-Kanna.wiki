@@ -6,16 +6,15 @@
 ###`Disclaimer:` The information contained in this document is based on the content provided for sample writing and on my own assumptions. "Not intended to use" on real life scenario.
 
 # Introduction
-## Overview
 The main object of this publication illustrates the usage of executive dashboard permission specifically from product admin persona.
 
-## Intended audience
+# Intended audience
 This publication is for  the below user personas:
 * Product admin,
 * An Account Master, and
 * Tenant admin.
 
-## Prerequisite
+# Prerequisite
 These Persona's should have access to CoreStack dashboard.
 
 # Admin roles and responsibilities
@@ -39,7 +38,9 @@ TA can create, assign  the dashboards to other user roles under the department.
 
 3. Navigate to "FinOps Bundle" under "Select Role Types" and choose "FinOps admin".
 
+![FinOps Bundle](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/Finops%20Bundle.jpg)
 
+4. Go to "Select Permission" and choose "View" under "Granted" access and click "Apply".
 
 
 
