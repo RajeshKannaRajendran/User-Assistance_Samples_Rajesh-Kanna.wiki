@@ -52,8 +52,9 @@ TA can create, assign  the dashboards to other user roles under the department.
 
 
 # How to verify access is granted
-1. Login in to Corestack finops admin account using AM credentials.
+1. Login in to Corestack finops admin account using Finops admin credentials.
 
+![Finops Admin login page](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/finops%20admin%20login.jpg)
 
 
 
