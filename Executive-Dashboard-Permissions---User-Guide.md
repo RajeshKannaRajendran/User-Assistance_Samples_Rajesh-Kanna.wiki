@@ -61,17 +61,19 @@ TA can create, assign  the dashboards to other user roles under the department.
 
 ![Finops admin verify ](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/Finops%20admin%20acces%20verify.jpg)
 
-3. When the Permission Demo Dashboard is visible, then the view access is granted.
+3. When the Permission Demo Dashboard is visible, then the view access for the dashboard is granted.
+
+
+# Glossary
+AM - Account Master
+PA - Product Admin
+TA - Tenant Admin.
 
 
 
 
-|column1|Column 2|Column 3|Column 4
----|---|---|---
-|Col text|Line Text|Preview Text|Sample Text
-|Sew|Few|Past|Present
-|King|Queen|Prince|Princess
 
 
-[rjsh.knna@gmail.com](mailto:rjsh.knna@gmail.com)
+
+[rjsh.knna@gmail.com](referto:rjsh.knna@gmail.com)
 
