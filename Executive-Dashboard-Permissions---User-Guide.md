@@ -14,9 +14,9 @@ The main object of this publication illustrates the usage of executive dashboard
 
 # Intended audience
 This publication is for  the below user personas:
-* Product admin,
-* An Account Master, and
-* Tenant admin.
+* Product admin (PA),
+* An Account Master (AM), and
+* Tenant admin (TA).
 
 # Prerequisite
 These Persona's should have access to CoreStack dashboard.
