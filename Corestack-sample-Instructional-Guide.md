@@ -6,8 +6,8 @@
 ### The information contained in this document is based on the content provided for sample and on my own assumptions. "Not intended to use" on real life scenario.
 
 # Title 1
-## Subtitle
-This is sample documentation for example..
+## Overview
+The guides in this section illustrate ..
 ##Disclaimer
 
 # Title 2
