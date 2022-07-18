@@ -42,7 +42,7 @@ TA can create, assign  the dashboards to other user roles under the department.
 
 4. Go to "Select Permission" and choose "View" under "Granted" access and click "Apply".
 
-
+![Granted Access](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/Grant%20Access.jpg)
 
 
 
