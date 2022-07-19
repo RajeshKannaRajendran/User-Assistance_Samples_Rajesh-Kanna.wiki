@@ -7,13 +7,13 @@
 6. [How to verify access is granted](#Title-6)
 7. [Glossary](#Title-7)
 
-`Disclaimer:` The information contained in this document is based on the content provided for sample writing and on my own assumptions. "Not intended to use" on real life scenario.
+`Disclaimer:` The information contained in this document is based on the content provided for sample writing and on my own assumptions. "Not intended to use" on real case scenario.
 
 # Introduction
-The main object of this publication illustrates the usage of executive dashboard permission specifically from product admin persona.
+The main object of this publication illustrates the usage of executive dashboard permission specifically from product admin.
 
 # Intended audience
-This publication is for  the below user personas:
+This publication is for  the below intended audiences:
 * Product admin (PA),
 * An Account Master (AM), and
 * Tenant admin (TA).
@@ -22,17 +22,17 @@ This publication is for  the below user personas:
 These Persona's should have access to CoreStack dashboard.
 
 # Admin roles and responsibilities
-## Product Admin (PA):
-PA can create, assign and/or share the dashboards to specific customer segments or all customers segments in the system. PA can also create, assign, and/or share the dashboard to specific user roles under product bundles.
+## Product Admin
+PA creates, assigns and share the dashboards to specific customer segments or all customers segments in the system. PA also creates, assign, and share the dashboard to specific user roles under product bundles.
 
-## Account Master (AM)
-AM can create, assign  the dashboards to specific customer segments or all customers segments in the system. AM can also create, assign, and/or share the dashboard to specific user roles under the department.
+## Account Master 
+AM creates, assign  the dashboards to specific customer segments or all customers segments in the system. AM can also create, assign, and share the dashboard to specific user roles under the department.
 
-## Tenant Admin (TA)
-TA can create, assign  the dashboards to other user roles under the department.
+## Tenant Admin
+TA creates and assign the dashboards to other user roles under the department.
 
 # How to assign permission under product admin
-1. Login in to Corestack PA account using PA credentials.
+1. Use PA credentials to login to PA corestack account.
 
 ![PA login Page](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/login%20page%201.jpg)
 
@@ -57,7 +57,7 @@ TA can create, assign  the dashboards to other user roles under the department.
 
 
 # How to verify access is granted
-1. Login in to Corestack finops admin account using Finops admin credentials.
+1. Use Finops admin credentials to login to Corestack finops admin account.
 
 ![Finops Admin login page](https://github.com/RajeshKannaRajendran/User-Assistance_Samples_Rajesh-Kanna/blob/main/finops%20admin%20login.jpg)
 
