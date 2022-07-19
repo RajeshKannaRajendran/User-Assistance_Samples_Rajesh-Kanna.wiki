@@ -23,10 +23,15 @@ These Persona's should have access to CoreStack dashboard.
 
 # Admin roles and responsibilities
 ## Product Admin
-PA creates, assigns and share the dashboards to specific customer segments or all customers segments in the system. PA also creates, assign, and share the dashboard to specific user roles under product bundles.
+PA creates, assigns and share the dashboards to the below users:
+* Specific customer segments
+* All customer segment
+* Specific user roles under product bundle.
 
 ## Account Master 
-AM creates, assign  the dashboards to specific customer segments or all customers segments in the system. AM can also create, assign, and share the dashboard to specific user roles under the department.
+AM creates, assign  the dashboards to the below users:
+* Specific departments.
+* Specific user roles under the department.
 
 ## Tenant Admin
 TA creates and assign the dashboards to other user roles under the department.
