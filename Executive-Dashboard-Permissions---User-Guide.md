@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Introduction](#Title-1)
-2. [Intended audience](#title-2)
+2. [Target group](#title-2)
 3. [Prerequisite](#Title-3)
 4. [Admin roles and responsibilities](#Title-4)
 5. [How to assign permission under product admin](#Title-5)
@@ -12,7 +12,7 @@
 # Introduction
 The main object of this publication illustrates the usage of executive dashboard permission specifically from product admin.
 
-# Intended audience
+# Target group
 This publication is for  the below intended audiences:
 * Product admin (PA),
 * An Account Master (AM), and
