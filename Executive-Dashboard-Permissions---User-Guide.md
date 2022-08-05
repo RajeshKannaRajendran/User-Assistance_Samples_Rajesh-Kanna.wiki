@@ -7,7 +7,7 @@
 6. [How to verify access is granted](#Title-6)
 7. [Glossary](#Title-7)
 
-`Disclaimer:` The information contained in this document is based on the content provided for sample writing and on my own assumptions. "Not intended to use" on real case scenario.
+`Disclaimer:` The information contained in this document is based on the content provided for sample writing and on my own assumptions. "Not intended to use" on production environment.
 
 # Introduction
 The main object of this publication illustrates the usage of executive dashboard permission specifically from product admin.
